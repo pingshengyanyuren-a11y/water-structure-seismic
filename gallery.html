@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图表画廊 · 水工结构地震动力分析</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", "SimHei", sans-serif;
+         background: #10161d; color: #e8eef2; padding: 22px; }
+  h1 { font-size: 20px; color: #7ec8ff; margin-bottom: 6px; }
+  .sub { color: #7a8fa3; font-size: 13px; margin-bottom: 22px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill,
+          minmax(460px, 1fr)); gap: 18px; }
+  .card { background: #182230; border: 1px solid #26384c; border-radius: 10px;
+          padding: 14px; }
+  .card h3 { font-size: 14px; color: #a8c8e8; margin-bottom: 10px; }
+  .card img { width: 100%; border-radius: 6px; display: block;
+              background: #fff; }
+  .card a { color: #6db8ff; font-size: 12.5px; text-decoration: none; }
+  @media (max-width: 1000px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<h1>图表画廊</h1>
+<div class="sub">全部图表由自写数值内核生成（matplotlib / seaborn / imageio / plotly）</div>
+<div class="grid">
+  <div class="card"><h3>01 · 地震动输入与反应谱</h3>
+    <img src="figs/01_waves_spectra.png" alt="地震波与反应谱"></div>
+  <div class="card"><h3>02 · 重力坝网格与振型</h3>
+    <img src="figs/02_mesh_modes.png" alt="网格与振型"></div>
+  <div class="card"><h3>03 · 三结构坝顶位移时程（EL Centro）</h3>
+    <img src="figs/03_top_displacement_th.png" alt="坝顶时程"></div>
+  <div class="card"><h3>04 · 重力坝最大主应力包络</h3>
+    <img src="figs/04_stress_contour.png" alt="应力云图"></div>
+  <div class="card"><h3>05 · 三种方法对比柱状图</h3>
+    <img src="figs/05_method_compare.png" alt="方法对比"></div>
+  <div class="card"><h3>06 · 各方法相对时程法偏差热力图</h3>
+    <img src="figs/06_deviation_heatmap.png" alt="偏差热力图"></div>
+  <div class="card"><h3>07 · 土石坝等效线性化非线性效应</h3>
+    <img src="figs/07_earth_dam_nonlinear.png" alt="土石坝非线性"></div>
+  <div class="card"><h3>08 · 重力坝地震变形动画（GIF）</h3>
+    <img src="figs/08_gravity_dam_anim.gif" alt="变形动画"></div>
+</div>
+</body>
+</html>
